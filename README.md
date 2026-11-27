@@ -1,4 +1,4 @@
-# 伊机控 EasyCon
+# EasyCon
 
 > Programme de contrôle automatisé pour Nintendo Switch — Permet des fonctionnalités Pokémon comme l'éclosion d'œufs entièrement automatique et le relâchement en masse.
 
@@ -72,7 +72,7 @@ Ce projet est distribué sous la licence GNU General Public License v3.0.
 ## 👥 Équipe du projet
 
 - **Mainteneurs** : [ca1e](https://github.com/ca1e) (maintenance actuelle), [elmagnifico](https://github.com/elmagnificogi)
-- **Auteur original** : [铃落](https://github.com/nukieberry)
+- **Auteur original** : [Língluò AKA nukieberry]  (https://github.com/nukieberry)
 
 ## 🔧 Support matériel
 
