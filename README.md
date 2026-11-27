@@ -1,90 +1,87 @@
 # 伊机控 EasyCon
 
-> 任天堂Switch自动化控制程序 - 实现全自动孵蛋、放生等宝可梦功能
+> Programme de contrôle automatisé pour Nintendo Switch — Permet des fonctionnalités Pokémon comme l'éclosion d'œufs entièrement automatique et le relâchement en masse.
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![.NET](https://img.shields.io/badge/.NET-10.0-purple.svg)](https://dotnet.microsoft.com/download/dotnet/10.0)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-blue.svg)](https://github.com/dotnet/core)
 
-## 项目简介
+## Présentation du projet
 
-伊机控（EasyCon）是一款功能强大的任天堂Switch自动化控制程序，通过自定义脚本语言、图像识别和虚拟手柄技术，实现对Switch主机的完全自动化控制。
+EasyCon (伊机控) est un programme puissant de contrôle automatisé pour Nintendo Switch qui permet un contrôle entièrement automatisé de la console Switch grâce à un langage de script personnalisé, la reconnaissance d'images et la technologie de manette virtuelle.
 
-### 项目截图
+### Captures d'écran du projet
 
 ![image-20220108012539217](https://s2.loli.net/2022/01/08/fZGywpk3mIh5Yde.png)
 ![image-20220108012549502](https://s2.loli.net/2022/01/08/SlCY95UFXJiIbuL.png)
 
-## 技术特性
+## Caractéristiques techniques
 
-- **虚拟手柄** - 完美模拟真实手柄操作，毫秒级精确时序
-- **图像识别** - 基于OpenCV的模板匹配和OCR文字识别，支持智能决策
-- **自研脚本语言** - 简单易学，支持复杂逻辑和实时调试
-- **跨平台** - 支持 Windows、Linux、macOS，提供GUI和CLI两种界面
+- **Manette virtuelle** — Simule parfaitement les opérations d'une vraie manette avec une précision temporelle de l'ordre de la milliseconde.
+- **Reconnaissance d'images** — Correspondance de modèles basée sur OpenCV et reconnaissance optique de caractères (OCR) prenant en charge la prise de décision intelligente.
+- **Langage de script maison** — Simple et facile à apprendre, prenant en charge une logique complexe et le débogage en temps réel.
+- **Multiplateforme** — Prend en charge Windows, Linux et macOS, avec deux interfaces : GUI et CLI.
 
-### 运行模式说明
+### Description des modes d'exécution
 
-**联机模式**（推荐新手）
-- 通过电脑控制单片机，脚本在电脑端运行
-- 实时显示运行过程，可以看到每一步操作
-- 支持虚拟手柄，可以直接在电脑上操作Switch
-- 适合调试和学习，操作直观友好
+**Mode en ligne** (recommandé pour les débutants)
+- Contrôle le microcontrôleur via l'ordinateur ; le script s'exécute sur l'ordinateur.
+- Affiche l'exécution en temps réel afin de voir chaque étape.
+- Prend en charge la manette virtuelle, permettant de contrôler directement la Switch depuis l'ordinateur.
+- Idéal pour le débogage et l'apprentissage, avec une prise en main intuitive et conviviale.
 
-**烧录模式**（推荐进阶用户）
-- 连线写入程序到单片机，脚本在单片机上运行
-- 运行时不需要保持电脑连接，可独立工作
-- 支持极限效率脚本，性能最优
-- 适合长时间自动化任务
+**Mode gravure** (recommandé pour les utilisateurs avancés)
+- Écrit le programme sur le microcontrôleur par câble ; le script s'exécute directement sur le microcontrôleur.
+- Ne nécessite pas de rester connecté à l'ordinateur pendant l'exécution et fonctionne de manière autonome.
+- Prend en charge les scripts à efficacité maximale pour des performances optimales.
+- Idéal pour les tâches d'automatisation de longue durée.
 
-**固件模式**（适合特定场景）
-- 生成固件文件后手动刷入单片机
-- 适合没有USB-TTL线的情况
-- 效果和烧录模式类似，部署灵活
+**Mode firmware** (adapté à certains scénarios spécifiques)
+- Permet de flasher manuellement le microcontrôleur après avoir généré le fichier de firmware.
+- Convient lorsqu'aucun câble USB-TTL n'est disponible.
+- Effet similaire au mode gravure, avec un déploiement flexible.
 
-## 应用场景
+## Scénarios d'utilisation
 
-**宝可梦系列**: 全自动孵蛋、批量放生、极巨战寻物、过帧、SL紫光、自动挖矿、战斗塔等
+**Série Pokémon** : Éclosion d'œufs entièrement automatique, relâchement par lot, recherche d'objets en raid Dynamax, avance d'images (*frame skipping*), *soft-reset* (SL) de faisceaux violets, minage automatique, Tour de combat, etc.
 
-**怪物猎人系列**: 自动刷护石、自动刷装备词条
+**Série Monster Hunter** : Farm automatique de talismans, farm automatique de statistiques/attributs d'équipement.
 
-**其他游戏**: 通用按键自动化，通过自定义脚本适配各种重复性操作
+**Autres jeux** : Automatisation générique des boutons pour adapter diverses actions répétitives via des scripts personnalisés.
 
-## 📚 核心文档
+## 📚 Documentation principale
 
-- **[快速开始](./docs/GETTING_STARTED.md)** - 新手友好的安装教程
-- **[系统架构](./docs/Framework.md)** - 技术栈与系统架构设计
-- **[脚本语法](./docs/Script.md)** - ECS脚本语言完整语法说明
-- **[文档中心](./docs/README.md)** - 完整的技术文档导航
+- **[Démarrage rapide](./docs/GETTING_STARTED.md)** — Tutoriel d'installation convivial pour les débutants
+- **[Architecture système](./docs/Framework.md)** — Pile technologique et conception de l'architecture système
+- **[Syntaxe des scripts](./docs/Script.md)** — Documentation complète de la syntaxe du langage de script ECS
+- **[Centre de documentation](./docs/README.md)** — Navigation complète dans la documentation technique
 
-## 🤝 参与贡献
+## 🤝 Contribuer
 
-我们欢迎各种形式的贡献！无论是bug报告、功能建议还是代码提交。
+Toutes les formes de contribution sont les bienvenues ! Qu'il s'agisse de signalements de bugs, de suggestions de fonctionnalités ou de soumissions de code.
 
-- 📋 [贡献指南](./CONTRIBUTING.md)
-- 🐛 [问题反馈](https://github.com/EasyConNS/EasyCon/issues)
+- 📋 [Guide de contribution](./CONTRIBUTING.md)
+- 🐛 [Signalement de problèmes](https://github.com/EasyConNS/EasyCon/issues)
 
-## 📝 开源许可
+## 📝 Licence open source
 
-本项目采用 GNU General Public License v3.0 许可证
+Ce projet est distribué sous la licence GNU General Public License v3.0.
 
-- 查看 [LICENSE](LICENSE) 文件了解详情
+- Consultez le fichier [LICENSE](LICENSE) pour plus de détails.
 
-## 👥 项目团队
+## 👥 Équipe du projet
 
-- **维护者**: [ca1e](https://github.com/ca1e)(当前维护)、[elmagnifico](https://github.com/elmagnificogi)
-- **原始作者**: [铃落](https://github.com/nukieberry)
+- **Mainteneurs** : [ca1e](https://github.com/ca1e) (maintenance actuelle), [elmagnifico](https://github.com/elmagnificogi)
+- **Auteur original** : [铃落](https://github.com/nukieberry)
 
-## 🔧 硬件支持
+## 🔧 Support matériel
 
-- **单片机固件**: [EasyMCU](https://github.com/EasyConNS/EasyMCU) - 支持 ESP32、Arduino 等兼容单片机
-- **[指令集说明](https://docs.qq.com/sheet/DZm1ydlZadkpncUNo?c=A88A0AZ0)** - 虚拟机指令集完整文档
+- **Firmware du microcontrôleur** : [EasyMCU](https://github.com/EasyConNS/EasyMCU) — Prend en charge les microcontrôleurs compatibles tels qu'ESP32, Arduino, etc.
+- **[Description du jeu d'instructions](https://docs.qq.com/sheet/DZm1ydlZadkpncUNo?c=A88A0AZ0)** — Documentation complète du jeu d'instructions de la machine virtuelle
 
 ---
 
 <div align="center">
-
-**让游戏自动化更简单** 🎮✨
-
-**最后更新**: 2026年4月16日
-
+**Rendre l'automatisation des jeux plus simple** 🎮✨
+**Dernière mise à jour** : 16 avril 2026
 </div>
