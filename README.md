@@ -8,7 +8,7 @@
 
 ## Présentation du projet
 
-EasyCon (伊机控) est un programme puissant de contrôle automatisé pour Nintendo Switch qui permet un contrôle entièrement automatisé de la console Switch grâce à un langage de script personnalisé, la reconnaissance d'images et la technologie de manette virtuelle.
+EasyCon (伊机控/yī-jī-kòng) est un programme puissant de contrôle automatisé pour Nintendo Switch qui permet un contrôle entièrement automatisé de la console Switch grâce à un langage de script personnalisé, la reconnaissance d'images et la technologie de manette virtuelle.
 
 ### Captures d'écran du projet
 
@@ -31,7 +31,7 @@ EasyCon (伊机控) est un programme puissant de contrôle automatisé pour Nint
 - Idéal pour le débogage et l'apprentissage, avec une prise en main intuitive et conviviale.
 
 **Mode gravure** (recommandé pour les utilisateurs avancés)
-- Écrit le programme sur le microcontrôleur par câble ; le script s'exécute directement sur le microcontrôleur.
+- Écrit le programme sur le microcontrôleur par câble USB ; le script s'exécute directement sur le microcontrôleur.
 - Ne nécessite pas de rester connecté à l'ordinateur pendant l'exécution et fonctionne de manière autonome.
 - Prend en charge les scripts à efficacité maximale pour des performances optimales.
 - Idéal pour les tâches d'automatisation de longue durée.
@@ -39,13 +39,15 @@ EasyCon (伊机控) est un programme puissant de contrôle automatisé pour Nint
 **Mode firmware** (adapté à certains scénarios spécifiques)
 - Permet de flasher manuellement le microcontrôleur après avoir généré le fichier de firmware.
 - Convient lorsqu'aucun câble USB-TTL n'est disponible.
-- Effet similaire au mode gravure, avec un déploiement flexible.
+- Fonctions similaire au mode gravure, avec un déploiement flexible.
 
 ## Scénarios d'utilisation
 
 **Série Pokémon** : Éclosion d'œufs entièrement automatique, relâchement par lot, recherche d'objets en raid Dynamax, avance d'images (*frame skipping*), *soft-reset* (SL) de faisceaux violets, minage automatique, Tour de combat, etc.
 
 **Série Monster Hunter** : Farm automatique de talismans, farm automatique de statistiques/attributs d'équipement.
+
+<b><img alt="Amiibo" width=6% align="bottom" src="https://web.archive.org/web/20180613215039im_/https://e3.nintendo.com/assets/logos/amiibo-logo.svg"></b> : Émulation des amiibos, téléchargement et envoi des fichiers NFC `.bin` vers la console.
 
 **Autres jeux** : Automatisation générique des boutons pour adapter diverses actions répétitives via des scripts personnalisés.
 
@@ -72,7 +74,7 @@ Ce projet est distribué sous la licence GNU General Public License v3.0.
 ## 👥 Équipe du projet
 
 - **Mainteneurs** : [ca1e](https://github.com/ca1e) (maintenance actuelle), [elmagnifico](https://github.com/elmagnificogi)
-- **Auteur original** : [Língluò AKA nukieberry]  (https://github.com/nukieberry)
+- **Auteur original** : [nukieberry (Língluò)]  (https://github.com/nukieberry)
 
 ## 🔧 Support matériel
 
@@ -84,4 +86,5 @@ Ce projet est distribué sous la licence GNU General Public License v3.0.
 <div align="center">
 **Rendre l'automatisation des jeux plus simple** 🎮✨
 **Dernière mise à jour** : 16 avril 2026
+**Traduction** : 27 novembre 2026  
 </div>
